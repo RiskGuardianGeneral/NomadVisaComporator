@@ -25,3 +25,18 @@ Thumbs.db
 # Environment
 .env
 .env.local
+
+# AI Assistant configs (internal use only)
+.claude/
+.gemini/
+.cursor/
+
+# Internal documentation
+MAIN_PLAN.md
+PROJECT_SUMMARY.md
+FINAL_UPDATE.md
+DEPLOYMENT_GUIDE.md
+QUICKSTART.md
+Reddit_post_with_comments.md
+Ubuntu.txt
+*Отчёт*.txt

@@ -1,3 +1,0 @@
-cd /mnt/f/Projects/Prophet_V2
-conda activate prophet_env
-

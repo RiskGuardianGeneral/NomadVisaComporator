@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "deny": [
-      "Read(./.env)",
-      "Read(./historical_data/**)"
-    ]
-  },
-  "enableAllProjectMcpServers": true 
-}
