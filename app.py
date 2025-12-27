@@ -53,16 +53,41 @@ def main():
         st.error("❌ Data file not found. Please ensure data/visas.csv exists.")
         return
 
+    # Initialize session state for reset
+    if 'reset_filters' not in st.session_state:
+        st.session_state.reset_filters = False
+
     # Sidebar - Filters
     st.sidebar.header("🔍 Filters")
+
+    # Reset filters button at the top
+    if st.sidebar.button("🔄 Reset filters"):
+        st.session_state.reset_filters = True
+        st.rerun()
+
+    # Set default values based on reset state
+    if st.session_state.reset_filters:
+        default_max_fee = int(df['visa_fee_usd'].max())
+        default_min_income = int(df['min_income_usd'].max())
+        default_regions = sorted(df['region'].unique().tolist())
+        default_complexity = sorted(df['complexity'].unique().tolist())
+        default_family = 0
+        st.session_state.reset_filters = False
+    else:
+        default_max_fee = int(df['visa_fee_usd'].max())
+        default_min_income = int(df['min_income_usd'].max())
+        default_regions = sorted(df['region'].unique().tolist())
+        default_complexity = sorted(df['complexity'].unique().tolist())
+        default_family = 0
 
     # Filter by maximum visa fee
     max_fee = st.sidebar.slider(
         "💰 Maximum visa fee (USD)",
         min_value=0,
         max_value=int(df['visa_fee_usd'].max()),
-        value=int(df['visa_fee_usd'].max()),
-        step=50
+        value=default_max_fee,
+        step=50,
+        key='max_fee_slider'
     )
 
     # Filter by maximum income requirement
@@ -70,8 +95,9 @@ def main():
         "📈 Maximum income requirement (USD/month)",
         min_value=0,
         max_value=int(df['min_income_usd'].max()),
-        value=int(df['min_income_usd'].max()),
-        step=250
+        value=default_min_income,
+        step=250,
+        key='min_income_slider'
     )
 
     # Filter by region
@@ -79,7 +105,8 @@ def main():
     selected_regions = st.sidebar.multiselect(
         "🌎 Select region(s)",
         options=all_regions,
-        default=all_regions
+        default=default_regions,
+        key='regions_select'
     )
 
     # Filter by complexity
@@ -88,7 +115,8 @@ def main():
     selected_complexity = st.sidebar.multiselect(
         "Select difficulty level",
         options=all_complexity,
-        default=all_complexity
+        default=default_complexity,
+        key='complexity_select'
     )
 
     # Filter by family-friendly
@@ -96,12 +124,9 @@ def main():
     family_filter = st.sidebar.radio(
         "Family support",
         options=["All", "Family-friendly only", "No family support"],
-        index=0
+        index=default_family,
+        key='family_radio'
     )
-
-    # Reset filters button
-    if st.sidebar.button("🔄 Reset filters"):
-        st.rerun()
 
     # Apply filters
     filtered_df = df[
