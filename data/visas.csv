@@ -1,0 +1,31 @@
+country,min_income_usd,visa_fee_usd,duration_months,complexity,region,source_url,family_friendly,notes
+Georgia,2000,300,12,Easy,Europe,https://www.entrepreneurship.ge,Yes,Remotely from Georgia program
+Mauritius,1500,100,12,Easy,Africa,https://passport.govmu.org,Yes,Premium Visa - very accessible
+Mexico,3600,180,12,Easy,Latin America,https://www.inm.gob.mx,Yes,Temporary Resident
+Indonesia,2000,350,60,Easy,Asia,https://www.imigrasi.go.id,Yes,B211A Second Home - 5 years!
+UAE,5000,287,12,Medium,Asia,https://u.ae,No,Requires $100k insurance
+Iceland,7000,600,12,Hard,Europe,https://utl.is,No,Highest income requirement
+Thailand,6667,300,6,Medium,Asia,https://www.mfa.go.th,No,LTR program - $80k/year
+Estonia,4900,100,12,Medium,Europe,https://e-resident.gov.ee,No,€4500/month requirement
+Portugal,700,75,12,Medium,Europe,https://www.portugalglobal.pt,No,D7 - passive income only
+Spain,2400,80,12,Medium,Europe,https://www.exteriores.gob.es,Yes,Allows 20% local work
+Croatia,2400,70,12,Easy,Europe,https://mup.gov.hr,Yes,Family-friendly option
+Italy,2800,116,12,Medium,Europe,https://vistoperitalia.esteri.it,Yes,Family-friendly option
+Malta,3200,300,12,Medium,Europe,https://nomadresidence.mt,Yes,Family-friendly option
+Greece,3500,75,24,Medium,Europe,https://www.mfa.gr,Yes,Family-friendly option
+Romania,2500,120,12,Easy,Europe,https://www.mae.ro,Yes,Family-friendly option
+Czech Republic,2500,150,12,Medium,Europe,https://www.mvcr.cz,No,Zivno - for self-employed
+Norway,3500,600,24,Hard,Europe,https://udi.no,No,Expensive application
+Japan,3000,400,6,Hard,Asia,https://www.mofa.go.jp,No,Allows 28% local work
+Costa Rica,3000,100,24,Easy,Latin America,https://www.migracion.go.cr,No,Rentista - passive income only
+Brazil,1500,200,12,Medium,Latin America,https://www.gov.br,No,Good budget option
+Argentina,1500,150,12,Easy,Latin America,https://www.argentina.gob.ar,No,Low cost option
+Colombia,685,180,24,Easy,Latin America,https://www.cancilleria.gov.co,No,Lowest income threshold
+Ecuador,1350,400,24,Easy,Latin America,https://www.ministeriodegobierno.gob.ec,No,Long duration available
+Uruguay,1500,200,12,Medium,Latin America,https://www.gub.uy,No,Stable option
+Barbados,2000,2000,12,Medium,Latin America,https://www.barbadoswelcomestamp.bb,Yes,High visa fee
+Malaysia,2000,220,12,Easy,Asia,https://esd.imi.gov.my,No,Good Asian option
+Taiwan,2500,100,12,Medium,Asia,https://www.boca.gov.tw,No,East Asia option
+South Africa,2500,250,12,Medium,Africa,https://www.dha.gov.za,No,African option
+Cape Verde,1500,200,12,Easy,Africa,https://www.portaldascomunidades.mne.pt,No,Island option
+Seychelles,2000,200,12,Easy,Africa,https://www.egov.sc,No,Island paradise option
